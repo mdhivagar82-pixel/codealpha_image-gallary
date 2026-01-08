@@ -4,7 +4,7 @@ A responsive image gallery built using **HTML, CSS, and JavaScript** as part of 
 
 ## 🔗 Live Demo
 👉 Click here to view the live project:  
-**https://mdhivagar82-pixel.github.io/codealpha_image-gallary/**
+**https://mdhivagar82-pixel.github.io/codealpha_image-gallaryTask1/**
 
 ## Features
 - Responsive image grid layout
